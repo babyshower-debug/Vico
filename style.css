@@ -1,0 +1,273 @@
+/* =======================================================
+   RESET
+======================================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#fdf8f3;
+    font-family:'Poppins', sans-serif;
+    font-weight:300;
+    color:#6d6d6d;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+/* =======================================================
+   CONTENEDOR GENERAL
+======================================================= */
+
+section{
+    width:100%;
+    max-width:500px;
+    margin:auto;
+    padding:80px 25px;
+}
+
+/* =======================================================
+   PORTADA
+======================================================= */
+
+.portada{
+
+    max-width:none;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:0;
+
+}
+
+.portada img{
+
+    width:100%;
+    max-width:500px;
+
+    animation:fadeInicio 1.3s ease;
+
+}
+
+/* =======================================================
+   TIPOGRAFÍA
+======================================================= */
+
+h1{
+
+    font-family:'Great Vibes', cursive;
+    font-size:72px;
+    font-weight:400;
+    color:#c7a37b;
+    line-height:0.95;
+
+}
+
+h2{
+
+    font-family:'Great Vibes', cursive;
+    font-size:54px;
+    font-weight:400;
+    color:#c7a37b;
+    margin-bottom:28px;
+
+}
+
+.info{
+
+    font-size:18px;
+    font-weight:300;
+    margin-top:24px;
+    line-height:1.8;
+
+}
+
+.info span{
+
+    color:#7e99bc;
+    padding:0 10px;
+}
+
+/* =======================================================
+   INVITACIÓN
+======================================================= */
+
+.invitacion{
+
+    padding-top:70px;
+    padding-bottom:70px;
+
+}/* =======================================================
+   CUENTA REGRESIVA
+======================================================= */
+
+.contador{
+    padding-top:70px;
+}
+
+.contador-grid{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-top:35px;
+}
+
+.box{
+    width:80px;
+    height:80px;
+    border:1.5px solid #7e99bc;
+    border-radius:18px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:#ffffff;
+    transition:0.3s ease;
+}
+
+.box:hover{
+    transform:translateY(-3px);
+}
+
+.box span{
+    font-size:28px;
+    font-weight:400;
+    color:#7e99bc;
+}
+
+.box small{
+    margin-top:4px;
+    font-size:12px;
+    color:#888888;
+}
+
+
+/* =======================================================
+   UBICACIÓN
+======================================================= */
+
+.ubicacion{
+    padding-top:70px;
+}
+
+
+/* =======================================================
+   REGALOS
+======================================================= */
+
+.regalos{
+    padding-top:70px;
+}
+
+.regalos a{
+    display:inline-block;
+    margin-top:20px;
+    padding:15px 35px;
+    border:2px solid #7e99bc;
+    border-radius:50px;
+    color:#7e99bc;
+    text-decoration:none;
+    font-weight:400;
+    transition:0.35s ease;
+}
+
+.regalos a:hover{
+    background:#7e99bc;
+    color:#ffffff;
+    transform:translateY(-4px);
+    box-shadow:0 12px 25px rgba(126,153,188,.20);
+}
+
+
+/* =======================================================
+   CIERRE
+======================================================= */
+
+.cierre{
+    padding-top:90px;
+    padding-bottom:90px;
+}
+
+.cierre img{
+    width:100%;
+    max-width:420px;
+    margin-top:30px;
+}
+
+
+/* =======================================================
+   ANIMACIONES
+======================================================= */
+
+.animar{
+    opacity:0;
+    transform:translateY(40px);
+    transition:all .9s ease;
+}
+
+.animar.visible{
+    opacity:1;
+    transform:translateY(0);
+}
+
+@keyframes fadeInicio{
+
+    from{
+        opacity:0;
+        transform:scale(.97);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+
+}
+
+
+/* =======================================================
+   RESPONSIVE
+======================================================= */
+
+@media (max-width:600px){
+
+    section{
+        padding:70px 20px;
+    }
+
+    h1{
+        font-size:64px;
+    }
+
+    h2{
+        font-size:48px;
+    }
+
+    .info{
+        font-size:17px;
+    }
+
+    .contador-grid{
+        gap:10px;
+    }
+
+    .box{
+        width:72px;
+        height:72px;
+    }
+
+    .box span{
+        font-size:24px;
+    }
+
+}
